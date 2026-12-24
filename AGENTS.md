@@ -44,6 +44,9 @@ Required document sections (mark genuinely inapplicable sections N/A with reason
 ### 4.3 Versioning
 Use knowledge/YYYY-MM-DD-vNNN-descriptive-topic.md. Determine the highest existing numeric version across the knowledge directory and increment by one; do not assume the next number from memory. Use UTC date or explicitly documented date convention. A new topic, correction or expansion gets a new file. Reference relevant prior versions and explain what is added or corrected. Old versions remain immutable. If concurrent writers create a collision, refresh the directory and choose the next unused version. Never overwrite.
 
+### 4.3.1 Updating existing topics
+When I provide new information about an existing topic, automatically locate and read its latest relevant version, compare the new material against it, and create a new consolidated version containing all still-valid previous knowledge plus the new details, corrections and improvements. Preserve unique details, explicitly document changes and superseded claims, cite both previous versions and new sources, and check for conflicts and duplication. Never overwrite or delete older knowledge versions. Do not require me to repeat the ADD prompt for each new contribution.
+
 ### 4.4 Quality gate before publication
 Check source coverage against the actual accessible material, section by section. Check references, technical accuracy, terminology, numerical claims, code status, privacy and security. Ensure no technical detail was silently skipped. Record explicit reasons for any omitted material. If completeness cannot be established, label the coverage limitation accurately rather than falsely marking the document complete. Do not publish a summary as a complete document. If essential source access is blocked, report the blocker; publish a clearly labeled partial version only if the owner authorizes it.
 
