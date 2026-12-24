@@ -1,4 +1,4 @@
-# Proxy-centered AI security workflows — v003
+# Proxy-centered AI security workflows
 Date: 2026-12-25 (UTC date convention). Status: partial source coverage, owner-authorized publication. New topic extending v002 (detailed AI security and harness), not replacing it. No implementation or live testing performed.
 
 ## Scope and sources
