@@ -61,9 +61,12 @@ Compare versions when relevant. Resolve explicit corrections using their provena
 ### 5.3 Return
 Answer the actual question with the requested level of detail. For requests to retrieve all knowledge, preserve all relevant technical detail; do not silently summarize. Cite exact repository paths, versions and section headings, with GitHub links when available. Include material limitations and uncertainty. Retrieval is read-only: no commits, edits, deletions or automatic knowledge additions unless the user also requests ADD KNOWLEDGE.
 
+### 5.4 Mandatory application of retrieved knowledge
+Retrieval alone is not completion when the user requests a task. Apply relevant retrieved knowledge to the actual task and subsequent relevant tasks in the session: use it to guide decisions, plans, implementation, configuration and validation as requested. Identify applicable principles and cite the versions informing material decisions. Verify applicability to the actual environment; do not blindly execute examples or override authorization. If no task is provided, retain the knowledge as working context until one is given. Repository access remains read-only in this mode; authorized work outside the knowledge repository is permitted when requested.
+
 ## 6. Definition of done
 ADD: original accessible sources reviewed; comprehensive document written; coverage and limitations disclosed; new version created without modifying previous files; successful commit confirmed.
-RETRIEVE: relevant versions inspected; answer grounded in actual content; conflicts and gaps disclosed; no repository changes.
+RETRIEVE: relevant versions inspected; answer grounded in actual content; relevant knowledge applied to the requested task; conflicts and gaps disclosed; no repository changes.
 
 ## 7. Owner's standing task
 For the ongoing HACKBOT research conversation, save each new technical knowledge topic as a new versioned Markdown file. Never remove old knowledge. Prioritize completeness over brevity in stored documents. Keep user-facing status reports concise. These rules apply to agents contributing to or consuming this repository regardless of model or provider.
